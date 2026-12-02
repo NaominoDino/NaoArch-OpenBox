@@ -1,0 +1,4 @@
+#!/bin/sh
+lxqt-policykit &
+tint2 &
+picom --backend glx &
